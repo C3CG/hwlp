@@ -1,0 +1,244 @@
+{
+  "submittedAt": "2026-12-26T11:39:35.158Z",
+  "source": "openspec/memory/graph/candidate.json",
+  "nodes": [
+    {
+      "id": "idx-specs-tetris-classic",
+      "category": "index-asset",
+      "title": "能力规格索引：tetris-classic",
+      "anchors": [
+        {
+          "path": "openspec/specs/index.md",
+          "sourceType": "specs-index",
+          "heading": "能力规格索引（openspec/specs）",
+          "line": 5,
+          "time": "2026-12-26"
+        }
+      ],
+      "workItems": [
+        "issue-1798283484301376293"
+      ],
+      "indexTarget": "openspec/specs/tetris-classic/spec.md"
+    },
+    {
+      "id": "idx-archive-tetris-web",
+      "category": "index-asset",
+      "title": "归档索引：网页版经典单机俄罗斯方块",
+      "anchors": [
+        {
+          "path": "openspec/changes/archive/index.md",
+          "sourceType": "archive-index",
+          "heading": "归档索引（openspec/changes/archive）",
+          "line": 5,
+          "time": "2026-12-26"
+        }
+      ],
+      "workItems": [
+        "issue-1798283484301376293"
+      ],
+      "archiveDirs": [
+        "openspec/changes/archive/2026-12-26-gpd-rnd-issue-1798283484301376293-tetris-web"
+      ],
+      "indexTarget": "openspec/changes/archive/2026-12-26-gpd-rnd-issue-1798283484301376293-tetris-web"
+    },
+    {
+      "id": "lesson-w52-tetris-web",
+      "category": "lesson",
+      "title": "网页版经典单机俄罗斯方块周卡结论",
+      "anchors": [
+        {
+          "path": "openspec/memory/memory-weekly-2026-W52.md",
+          "sourceType": "weekly-card",
+          "heading": "issue-1798283484301376293 — 网页版经典单机俄罗斯方块",
+          "line": 8,
+          "time": "2026-12-26"
+        }
+      ],
+      "workItems": [
+        "issue-1798283484301376293"
+      ],
+      "archiveDirs": [
+        "openspec/changes/archive/2026-12-26-gpd-rnd-issue-1798283484301376293-tetris-web"
+      ]
+    },
+    {
+      "id": "lesson-rolling-practices",
+      "category": "lesson",
+      "title": "已验证可复用工程实践",
+      "anchors": [
+        {
+          "path": "openspec/memory/memory-current.md",
+          "sourceType": "rolling",
+          "heading": "已验证可复用工程实践",
+          "line": 13,
+          "time": "2026-12-26"
+        }
+      ],
+      "workItems": [
+        "issue-1798283484301376293"
+      ],
+      "archiveDirs": [
+        "openspec/changes/archive/2026-12-26-gpd-rnd-issue-1798283484301376293-tetris-web"
+      ]
+    },
+    {
+      "id": "decision-engine-page-split",
+      "category": "decision",
+      "title": "规则引擎与页面分离",
+      "anchors": [
+        {
+          "path": "openspec/memory/memory-weekly-2026-W52.md",
+          "sourceType": "weekly-card",
+          "heading": "issue-1798283484301376293 — 网页版经典单机俄罗斯方块",
+          "line": 8,
+          "time": "2026-12-26"
+        }
+      ],
+      "workItems": [
+        "issue-1798283484301376293"
+      ],
+      "archiveDirs": [
+        "openspec/changes/archive/2026-12-26-gpd-rnd-issue-1798283484301376293-tetris-web"
+      ]
+    },
+    {
+      "id": "sop-canvas-engine-page-split",
+      "category": "sop",
+      "title": "Canvas 对局页引擎与页面分离",
+      "anchors": [
+        {
+          "path": "openspec/memory/skill-drafts/canvas-engine-page-split.md",
+          "sourceType": "skill-draft",
+          "heading": "canvas-engine-page-split",
+          "line": 1,
+          "time": "2026-12-26"
+        }
+      ],
+      "skillName": "canvas-engine-page-split",
+      "workItems": [
+        "issue-1798283484301376293"
+      ]
+    },
+    {
+      "id": "sop-static-page-local-highscore",
+      "category": "sop",
+      "title": "静态页本机最高分",
+      "anchors": [
+        {
+          "path": "openspec/memory/skill-drafts/static-page-local-highscore.md",
+          "sourceType": "skill-draft",
+          "heading": "static-page-local-highscore",
+          "line": 1,
+          "time": "2026-12-26"
+        }
+      ],
+      "skillName": "static-page-local-highscore",
+      "workItems": [
+        "issue-1798283484301376293"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "id": "e-archive-to-spec",
+      "source": "idx-archive-tetris-web",
+      "target": "idx-specs-tetris-classic",
+      "scope": "project",
+      "relation": "implements",
+      "bases": [
+        {
+          "type": "index-row",
+          "path": "openspec/changes/archive/index.md",
+          "line": 5
+        },
+        {
+          "type": "index-row",
+          "path": "openspec/specs/index.md",
+          "line": 5
+        }
+      ],
+      "weight": 0.9,
+      "ruleVersion": "graph-rules@1"
+    },
+    {
+      "id": "e-week-to-archive",
+      "source": "lesson-w52-tetris-web",
+      "target": "idx-archive-tetris-web",
+      "scope": "project",
+      "relation": "summarizes",
+      "bases": [
+        {
+          "type": "archive-dir",
+          "path": "openspec/memory/memory-weekly-2026-W52.md",
+          "line": 10
+        }
+      ],
+      "weight": 0.95,
+      "ruleVersion": "graph-rules@1"
+    },
+    {
+      "id": "e-rolling-to-week",
+      "source": "lesson-rolling-practices",
+      "target": "lesson-w52-tetris-web",
+      "scope": "project",
+      "relation": "consolidates",
+      "bases": [
+        {
+          "type": "heading",
+          "path": "openspec/memory/memory-current.md",
+          "line": 13
+        }
+      ],
+      "weight": 0.85,
+      "ruleVersion": "graph-rules@1"
+    },
+    {
+      "id": "e-decision-from-week",
+      "source": "decision-engine-page-split",
+      "target": "lesson-w52-tetris-web",
+      "scope": "project",
+      "relation": "extracted-from",
+      "bases": [
+        {
+          "type": "weekly-entry",
+          "path": "openspec/memory/memory-weekly-2026-W52.md",
+          "line": 8
+        }
+      ],
+      "weight": 0.88,
+      "ruleVersion": "graph-rules@1"
+    },
+    {
+      "id": "e-sop-engine-from-decision",
+      "source": "sop-canvas-engine-page-split",
+      "target": "decision-engine-page-split",
+      "scope": "project",
+      "relation": "codifies",
+      "bases": [
+        {
+          "type": "skill-draft",
+          "path": "openspec/memory/skill-drafts/canvas-engine-page-split.md",
+          "line": 1
+        }
+      ],
+      "weight": 0.86,
+      "ruleVersion": "graph-rules@1"
+    },
+    {
+      "id": "e-sop-highscore-from-week",
+      "source": "sop-static-page-local-highscore",
+      "target": "lesson-w52-tetris-web",
+      "scope": "project",
+      "relation": "codifies",
+      "bases": [
+        {
+          "type": "skill-draft",
+          "path": "openspec/memory/skill-drafts/static-page-local-highscore.md",
+          "line": 1
+        }
+      ],
+      "weight": 0.84,
+      "ruleVersion": "graph-rules@1"
+    }
+  ]
+}

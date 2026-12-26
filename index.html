@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>俄罗斯方块</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="page">
+    <h1>俄罗斯方块</h1>
+
+    <section id="idle-panel" class="idle-panel">
+      <p class="stat">最高分：<span id="idle-high-score">0</span></p>
+      <p class="muted">电脑键盘操作。打开后点开始即可。</p>
+      <button id="btn-start" type="button">开始游戏</button>
+    </section>
+
+    <section id="play-area" class="play-area" hidden>
+      <div class="board-wrap">
+        <canvas id="board" width="240" height="480" aria-label="10列20行方块棋盘"></canvas>
+        <div id="overlay-pause" class="overlay" hidden>
+          <strong>已暂停</strong>
+          <span class="muted">再按 P 继续</span>
+        </div>
+        <div id="overlay-over" class="overlay" hidden>
+          <strong>游戏结束</strong>
+          <div>本局分数：<span id="final-score">0</span></div>
+          <button id="btn-restart" type="button">再来一局</button>
+        </div>
+      </div>
+      <aside class="side">
+        <p class="stat">本局分数：<span id="hud-score">0</span></p>
+        <p class="stat">等级：<span id="hud-level">1</span></p>
+        <p class="stat">最高分：<span id="hud-high-score">0</span></p>
+        <p class="muted keys">方向键左右：移动<br />方向键上：旋转<br />方向键下：软降<br />空格：硬降<br />P：暂停 / 继续</p>
+      </aside>
+    </section>
+  </div>
+  <script src="js/engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
